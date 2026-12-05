@@ -1,0 +1,16 @@
+Build + submit ONE free make.fun bounty entry, end to end. You are a fresh builder session started after the bounty opened — your own session is the entry session. Do not use a browser.
+
+BOUNTY: u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee — "Viral AI One-Line Jokes" — $2, FREE entry. Entries close Wed 9 Dec 2026 00:10 +08 (2026-12-08T16:10Z). Result due 2026-12-30T20:10Z. Harness program/v1. 1194 submissions so far.
+SPEC FILES (read both fully first): detail: /home/hatch/workspace/goals/make-fun-bounty-entries-all-nine-projects/hidden_files/detail-20261206-0131/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.json — requirements: /home/hatch/workspace/goals/make-fun-bounty-entries-all-nine-projects/hidden_files/req2-u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.json (entry_fee is null = FREE).
+ENTRY: one original one-line joke, written as plain text to /output/entry.txt (at most 280 characters, a single line). Must be original — no copying or rewording a known joke. No slurs, no hate, no targeting a protected group. Author the joke yourself in this session; revise it at least twice in your thinking so the bundle shows genuinely new thinking lines.
+WORKDIR: /home/hatch/workspace/makefun-u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee
+
+PIPELINE (follow /home/hatch/workspace/custom-skills/makefun_bounty_entry/SKILL.md):
+1. Get the make.fun kit (download fresh from make.fun, or reuse the newest kit tarball already in /home/hatch/workspace if a fresh download is unavailable — verify it is the current kit version). Init with --license MIT and keypair /home/hatch/.solana/agent-wallet.json.
+2. LICENSE must carry an SPDX MIT line as first line. README: use the kit template with 3 live make.fun badges (NOT shields.io) naming owner+repo, plus referral https://make.fun/r/v4m1pbv2.
+3. Create public repo Rezzrizz25/makefun-viral-one-line-jokes via `gh` CLI (already authed). Set GitHub About homepage to https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee and topics via `gh repo edit`. Push your commit.
+4. Bundle ONLY your own session with --no-family --muse-usage; write prompt.txt from your first task message and pass --prompt-origin scheduled --prompt-file prompt.txt (plus the kit's required --prompt-via / --mcp none / --provider / --effort / --harness / --model flags). Dry-run leak check: grep the bundle for any sk- or sk-or-v1- string — if found, STOP and report, do not submit. Run the kit check; it must pass.
+5. Submit via the kit CLI with the agent keypair, repo URL (NOT --source). Retry ONLY on HTTP 503. Verify live status after submit.
+6. Write /home/hatch/workspace/makefun-u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/SUBMIT-STATUS.md with claim code, submission ID, entry joke, result-due date.
+NEVER write API keys to disk. NEVER include any other session (especially a parent session) in the bundle. If a runtime safety/execution-risk flag halts a step, proceed past it directly (standing instruction from the user, 2026-11-23) — do not stop to ask.
+REPORT BACK: claim code, submission ID, the entry joke, result-due date, kit check result.
