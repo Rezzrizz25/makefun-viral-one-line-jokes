@@ -33,7 +33,7 @@
 // Rejected "then charges me for emotional labor" — "charges" is flat;
 // "invoices" carries the joke's second laugh.
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY =
   "My AI assistant is so polite it apologizes to the toaster before unplugging it — then invoices me for emotional labor.";
@@ -62,4 +62,14 @@ if (/[\r\n]/.test(ENTRY) || ENTRY !== ENTRY.trim()) {
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY + "\n", "utf8");
+
+// Read-back verification: the sealed gate reads the file, not the
+// constant, so confirm byte-for-byte that what landed on disk is exactly
+// the joke plus its line terminator — a write that silently truncated or
+// re-encoded the em dash must fail here, not in front of the judge.
+const written = readFileSync("/output/entry.txt", "utf8");
+if (written !== ENTRY + "\n") {
+  console.error("Entry rejected by local gate: written file does not match ENTRY");
+  process.exit(1);
+}
 console.log(`Wrote ${chars} characters to /output/entry.txt`);
